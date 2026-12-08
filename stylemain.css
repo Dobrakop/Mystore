@@ -265,3 +265,269 @@ iframe {
 .item:hover {
     animation:flip 1s; /* <-- АНІМАЦІЯ КАРТОК ПРИ НАВЕДЕННІ */
 }
+
+
+/* ================================= */
+/* ADAPTIVE DESIGN - ALL PAGES */
+/* ================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* TABLETS AND SMALL LAPTOPS */
+@media (max-width: 1000px) {
+
+    .main-grid {
+        grid-template-columns: 25px 1fr 25px;
+    }
+
+    header,
+    .contenn {
+        min-height: 550px;
+        height: 75vh;
+        background-position: center;
+    }
+
+    nav {
+        padding: 35px 25px;
+    }
+
+    .menu ul li {
+        padding: 15px;
+    }
+
+    .menu {
+        font-size: 17px;
+    }
+
+    .logo {
+        max-height: 80px;
+        width: auto;
+    }
+
+    .banner h1 {
+        font-size: 42px;
+    }
+
+    .contentinfo {
+        grid-column: 2 / 3;
+        font-size: 30px;
+        text-align: center;
+        padding-top: 55px;
+        padding-bottom: 60px;
+    }
+
+    .tiles {
+        grid-column: 2 / 3;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+
+    .contactsBlock,
+    .request,
+    .map_desc {
+        grid-column: 2 / 3;
+    }
+
+    .contactsBlock {
+        padding: 80px 0;
+    }
+
+    .social_contacts {
+        width: 30%;
+    }
+
+    iframe {
+        height: 400px;
+    }
+
+    .button-42 {
+        font-size: 17px;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 650px) {
+
+    .main-grid {
+        grid-template-columns: 12px 1fr 12px;
+    }
+
+    header,
+    .contenn {
+        height: 65vh;
+        min-height: 420px;
+        background-position: center;
+    }
+
+    nav {
+        height: auto;
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        height: 65px;
+        width: auto;
+    }
+
+    .menu {
+        font-size: 14px;
+        animation: none;
+    }
+
+    .menu ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu ul li {
+        padding: 8px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .contentinfo {
+        grid-column: 2 / 3;
+        font-size: 23px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .contentinfo p {
+        font-size: 15px;
+    }
+
+    .tiles {
+        grid-column: 2 / 3;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 50px;
+    }
+
+    .tiles .item {
+        width: 100%;
+    }
+
+    .tiles .item img {
+        width: 100%;
+        height: auto;
+        max-height: 400px;
+        object-fit: cover;
+    }
+
+    .contactsBlock {
+        grid-column: 2 / 3;
+        height: auto;
+        padding: 50px 0;
+    }
+
+    .request {
+        grid-column: 2 / 3;
+    }
+
+    input {
+        font-size: 16px;
+        padding: 15px 5px;
+        margin: 15px 0;
+    }
+
+    .submit {
+        max-width: 100%;
+    }
+
+    .map_desc {
+        grid-column: 2 / 3;
+        padding-top: 40px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 300px;
+        margin-top: 15px;
+    }
+
+    footer {
+        height: auto;
+        min-height: 200px;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    footer p {
+        padding: 20px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .social_contacts {
+        width: 50%;
+    }
+
+    .button {
+        font-size: 25px;
+    }
+
+    .button-42 {
+        font-size: 15px;
+        white-space: normal;
+        height: auto;
+        min-height: 40px;
+        line-height: 1.4;
+    }
+
+    .button-62 {
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .menu,
+    .banner,
+    .logo {
+        animation: none;
+    }
+
+    .item:hover {
+        animation: none;
+    }
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+
+    .menu {
+        font-size: 12px;
+    }
+
+    .menu ul li {
+        padding: 6px;
+    }
+
+    .banner h1 {
+        font-size: 27px;
+    }
+
+    .contentinfo {
+        font-size: 19px;
+    }
+
+    .button-42 {
+        font-size: 13px;
+    }
+
+    .social_contacts {
+        width: 70%;
+    }
+}
