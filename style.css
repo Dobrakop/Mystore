@@ -199,3 +199,187 @@ footer p {
 .item:hover {
     animation:flip 1s;
 }
+
+/* ============================= */
+/* ADAPTIVE DESIGN */
+/* ============================= */
+
+/* Щоб розміри елементів рахувалися правильно */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Планшети та невеликі ноутбуки */
+@media (max-width: 1000px) {
+
+    .main-grid {
+        grid-template-columns: 20px 1fr 20px;
+    }
+
+    header {
+        height: 75vh;
+        min-height: 500px;
+    }
+
+    nav {
+        padding: 35px 25px;
+        height: auto;
+    }
+
+    .menu ul li {
+        padding: 1em;
+    }
+
+    .menu {
+        font-size: 17px;
+    }
+
+    .banner h1 {
+        font-size: 42px;
+    }
+
+    .banner p {
+        max-width: 70%;
+    }
+
+    .tiles {
+        grid-column: 2 / 3;
+        gap: 25px;
+    }
+
+    .papo {
+        grid-column: 2 / 3;
+    }
+
+    .social_contacts {
+        width: 30%;
+    }
+}
+
+/* Телефони */
+@media (max-width: 650px) {
+
+    .main-grid {
+        grid-template-columns: 12px 1fr 12px;
+    }
+
+    header {
+        height: 65vh;
+        min-height: 400px;
+        background-position: center;
+    }
+
+    nav {
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        height: 65px;
+        width: auto;
+    }
+
+    .menu {
+        font-size: 14px;
+        animation: none;
+    }
+
+    .menu ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu ul li {
+        padding: 10px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .banner p {
+        font-size: 16px;
+        max-width: 90%;
+        padding: 25px 0;
+    }
+
+    .tiles {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .papo {
+        height: auto;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        text-align: center;
+    }
+
+    footer {
+        height: auto;
+        min-height: 200px;
+        padding: 30px 10px;
+        text-align: center;
+    }
+
+    footer p {
+        padding: 20px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .social_contacts {
+        width: 50%;
+    }
+
+    .button {
+        font-size: 25px;
+    }
+
+    .banner,
+    .item:hover {
+        animation: none;
+    }
+}
+
+/* Дуже маленькі телефони */
+@media (max-width: 380px) {
+
+    .menu {
+        font-size: 12px;
+    }
+
+    .menu ul li {
+        padding: 7px;
+    }
+
+    .banner h1 {
+        font-size: 27px;
+    }
+
+    .stars {
+        font-size: 19px;
+    }
+
+    .stars span {
+        font-size: 12px;
+    }
+
+    .review p {
+        font-size: 13px;
+    }
+}
